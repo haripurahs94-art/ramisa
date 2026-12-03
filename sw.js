@@ -1,10 +1,11 @@
-const CACHE = 'ramisa-pathshala-v13';
+const CACHE = 'ramisa-pathshala-v15';
 const CORE = [
   './',
   './index.html',
   './animals.js',
   './arabic.js',
   './arabic3.js',
+  './compare.js',
   './manifest.webmanifest',
   './favicon.ico',
   './icons/icon-192.png',
